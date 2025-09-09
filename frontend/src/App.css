@@ -1,0 +1,135 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background:linear-gradient(#e5cccc, #e87fa4);
+}
+
+.todo-container {
+  max-width: 480px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.todo-heading {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.add-btn {
+  padding: 10px 16px;
+  background: #0592f0;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #399ad6;
+}
+
+.message {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: green;
+}
+
+
+.toggle-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background: #5148cc;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.todo-item {
+  background: #fafafa;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;  
+  align-items: center;               
+  gap: 10px;
+}
+
+.todo-title {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.todo-status {
+  font-weight: bold;
+  font-size: 14px;
+  color: #555;
+  text-align: center;           
+}
+
+
+.todo-item:hover {
+  transform: scale(1.02);
+}
+
+.completed .todo-title {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.completed .todo-status {
+  color: gray;
+}
+
+.complete-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  padding: 6px 10px;
+  cursor: pointer;
+  justify-self: end;             
+}
+
+.complete-btn:hover {
+  background: #1e7e34;
+}
+.done-placeholder {
+  height: 1px;  
+}
